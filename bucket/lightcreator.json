@@ -1,12 +1,12 @@
 {
-    "version": "1.1.4",
+    "version": "1.1.6",
     "description": "LightCreator: laser engraver and cutter design and control software",
     "homepage": "https://github.com/michalsarna/LightCreator",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/michalsarna/LightCreator/releases/download/v1.1.4/lightcreator-v1.1.4-windows-x86_64.zip",
-            "hash": "fe1ee756e0502445cb0a227bbbfc25bcb10856597c54fe5a75e4482b5e24ba0e"
+            "url": "https://github.com/michalsarna/LightCreator/releases/download/v1.1.6/lightcreator-v1.1.6-windows-x86_64.zip",
+            "hash": "ffd8c17eb6ef51c72274e247d6acf92d922032b350e5214e45cce3fde72beaf2"
         }
     },
     "bin": "lightcreator.exe",
