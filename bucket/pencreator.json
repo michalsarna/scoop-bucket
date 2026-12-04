@@ -1,12 +1,12 @@
 {
-    "version": "1.2.1",
+    "version": "1.2.2",
     "description": "PenCreator: pen plotter software with pens as layers, plot preview and G-code",
     "homepage": "https://github.com/michalsarna/PenCreator",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/michalsarna/PenCreator/releases/download/v1.2.1/pencreator-v1.2.1-windows-x86_64.zip",
-            "hash": "031a2ccaf603c8e16184786579ed65ebf78a4238257dd0d747ee444948cf4d10"
+            "url": "https://github.com/michalsarna/PenCreator/releases/download/v1.2.2/pencreator-v1.2.2-windows-x86_64.zip",
+            "hash": "c9c5e2ef96dd7593f2d1fc52d91df389505b9dc3eec12a3b09c2218500ee782e"
         }
     },
     "bin": "pencreator.exe",
