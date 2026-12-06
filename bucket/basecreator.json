@@ -1,12 +1,12 @@
 {
-    "version": "3.5.4",
+    "version": "3.5.7",
     "description": "BaseCreator: a drawing program that writes the project files of the Creator apps",
     "homepage": "https://github.com/michalsarna/baseCreator",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/michalsarna/baseCreator/releases/download/v3.5.4/basecreator-v3.5.4-windows-x86_64.zip",
-            "hash": "85f80283a894cc99bcdf0db837f932a694301b6c5dac3a3194cd969053cb7e3a"
+            "url": "https://github.com/michalsarna/baseCreator/releases/download/v3.5.7/basecreator-v3.5.7-windows-x86_64.zip",
+            "hash": "b246d54d3d040daf66d660128080448cd5799af1a2f171fce6b4531e4554ac55"
         }
     },
     "bin": "basecreator.exe",
