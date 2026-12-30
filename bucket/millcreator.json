@@ -1,12 +1,12 @@
 {
-    "version": "1.4.8",
+    "version": "1.4.9",
     "description": "MillCreator: cNC milling software with toolpaths, 3D view and G-code",
     "homepage": "https://github.com/michalsarna/MillCreator",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/michalsarna/MillCreator/releases/download/v1.4.8/millcreator-v1.4.8-windows-x86_64.zip",
-            "hash": "4cc36dee4a1154182fe1e8ef2ffa6f626bcf860d774208a3fd63fadb07aef278"
+            "url": "https://github.com/michalsarna/MillCreator/releases/download/v1.4.9/millcreator-v1.4.9-windows-x86_64.zip",
+            "hash": "dd60e9d747dabfa12f6d6aaee10a150040041d6c5667e12d26323efd3be21ec6"
         }
     },
     "bin": "millcreator.exe",
